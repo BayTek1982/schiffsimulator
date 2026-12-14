@@ -1,5 +1,5 @@
 /* Schiff-Simulator – erst das Netz, sonst der Zwischenspeicher (läuft dann auch ohne Verbindung) */
-const CACHE = 'schiff-v1';
+const CACHE = 'schiff-v2';
 const FILES = [
   "./",
   "index.html",
